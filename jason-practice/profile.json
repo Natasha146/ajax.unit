@@ -1,3 +1,11 @@
-{"name": "natasha", "grade": 12, 
-"isSenior": true , 
-"favoriteFoods": ["sushi", "pasta", "chicken sandwich"], "nickname": null}
+{
+    "name": "natasha",
+    "grade": 12,
+    "isSenior": true,
+    "favoriteFoods": [
+        "sushi",
+        "pasta",
+        "chicken sandwich"
+    ],
+    "nickname": "Nat"
+}
