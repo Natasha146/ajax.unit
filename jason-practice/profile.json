@@ -1,6 +1,6 @@
 {
     "name": "natasha",
-    "grade": 12,
+    "grade": "12",
     "isSenior": true,
     "favoriteFoods": [
         "sushi",
